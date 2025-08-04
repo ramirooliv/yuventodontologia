@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+   overflow-x: hidden;
+}
+
+.box{
+    width: 100vw;
+    height: 90vh;
+    background: rgb(240, 240, 143);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 30px;
+    padding-bottom: 90px;
+  
+}
+
+.box h1{
+    padding-bottom: 30px;
+    color: purple;
+}
+.content{
+    height: 910px;
+    width: 410px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+.content .slide img{
+    width: 100%;
+    height: 100%;
+}
+
+.navegation{
+    position: absolute;
+    bottom: 20px;
+    left:80px;
+    display: flex;
+    background: white;
+    display: none;
+
+}
+
+
+.bar{
+    width:15px;
+    height: 15px;
+    border:2px solid white;
+    margin: 6px;
+    border-radius: 15px;
+    cursor: pointer;
+    transform: .5s ease;
+}
+
+.bar:hover{
+background-color: white;
+}
+
+input{
+    display: none;
+}
+
+.slides{
+    display:flex;
+    width:500%;
+    height: 100%;
+}
+
+.slide{
+    width:20%;
+    transition: .6s;
+}
+
+#slide1 :checked ~.s1{
+    margin-left: 0%;
+}
+
+#slide2:checked~.s1{
+    margin-left: -20%;
+}
+#slide3:checked~.s1{
+    margin-left: -40%;
+}
+#slide4:checked~.s1{
+    margin-left: -60%;
+}
+
+#slide5:checked~.s1{
+    margin-left: -80%;
+}
+
+@media(min-width:1024px){
+    header{
+        justify-content: space-between;
+        padding-left: 50px;
+        padding-right: 70px;
+    }
+    .fundo{
+        display:none;
+    }
+    main{
+        display: none;
+    }
+    .main1024{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        height: 80vh;
+        overflow: hidden;
+        background: #dbb84596 ;
+        gap:200px;
+       
+    }
+    .main1024 p{
+        font-size:20px;
+        color: purple;
+        
+        padding-right: 70px;
+        
+    }
+    .main1024 .dd24{
+        width: 100%;
+    }
+    .main1024 .foto1{
+        width: 50%;
+        height: 400px;
+        
+        border-radius: 10px;
+        box-shadow:2px 2px 2px 2px  rgba(0, 0, 0, 0.411);
+        margin-left: 100px;
+      
+    }
+    .dd24{
+        
+        padding-right: 80px;
+        display: flex;
+        flex-direction: column;
+        gap:80px;
+       
+        justify-content: center;
+        align-items: center;
+    }
+
+    .dd24 a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       text-decoration: none;
+       width:150px;
+            height: 50px;
+            border: 5px solid rgba(236, 236, 109, 0.76);
+            border-radius: 10px;
+            text-decoration: none;
+            color: purple;
+            font-size: 20px;
+            background: white
+    }
+    .dd24 a:hover{
+        background: goldenrod;
+    }
+
+    .dd24 p{
+        text-align: center;
+    }
+    .foto1 img{
+        width:100%;
+        height: 100%;
+    }
+
+
+    .tratamentos h1{
+       font-size:40px;
+    }
+    .tratamentos ul{
+        font-size: 35px;
+    }
+
+    .perfil{
+       display:none;
+        
+    }
+
+    .perfil1024{
+        display: flex;
+        width: 100vw;
+        height: 500px;
+        overflow: hidden;
+        justify-content: center;
+        align-items: center;
+        background: rgba(235, 235, 29, 0.842);
+        
+    }
+
+    .perfil1024 .foto1024{
+        width:50vw;
+        
+        display: flex;
+        justify-content: center;
+    }
+
+   
+
+    .perfil1024 .section1024{
+        display: flex;
+        flex-direction: column;
+        gap:30px;
+        justify-content: center;
+        align-items: center;
+        width: 30vw;
+       
+    }
+
+    .section1024 p{
+        font-size: 20px;
+    }
+
+    .section1024 a{
+      width:150px;
+            height: 50px;
+            border: 5px solid rgba(236, 236, 109, 0.76);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: purple;
+            font-size: 20px;
+
+     }
+
+     .section1024 a:hover{
+        background: white;
+     }
+
+}
+
+
+@media(max-width:698px){
+ 
+    header h2{
+        display:none;
+    }
+
+    header a{
+      display:none;
+    }
+
+    .main1024{
+        display:none;
+    }
+
+    .perfil1024{
+        display:none;
+    }
+
+  
+}
+
+
+
+
+
+
+
+
+

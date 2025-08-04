@@ -1,0 +1,206 @@
+.fundo{
+    width: 100vw;
+    height: 80vh;
+}
+.fundo img{
+    width: 100%;
+    height: 100%;
+}
+
+header{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 20vh;
+background: #DBB745;
+padding-top: 30px;
+
+}
+
+        header a{
+            width:150px;
+            height: 50px;
+            border: 2px solid rgb(236, 236, 109);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: purple;
+            font-size: 20px;
+           }
+
+      header a:hover{
+        background-color: white;
+      }
+
+        header h2{
+            color:purple;
+            font:bold arial;
+        }
+
+header h1{
+    display: none;
+}
+header button{
+    display: none;
+}
+
+main{
+    height: 35vh;
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 30px;
+}
+
+main p{
+    font: normal 17pt arial;
+}
+
+button{
+    color: black;
+    font:normal 15pt arial;
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    border: 2px solid rgb(197, 197, 40);
+}
+button:hover{
+    background: white;
+}
+
+.tratamentos{
+    height: 50vh;
+    background: rgb(245, 245, 140);
+    padding: 40px;
+    padding-bottom: 500px;
+   
+}
+
+.tratamentos h1{
+    text-align: center;
+    padding-bottom: 30px;
+    color: purple;
+}
+
+.tratamentos ul{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    justify-items: center;
+    align-items: center;
+    font: normal arial;
+    font-size: 25px;
+    list-style: none;
+    gap:19px;
+    text-align: center;
+    color: purple;
+}
+
+.perfil{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: rgba(238, 188, 123, 0.863);
+    gap: 60px;
+    padding-bottom: 50px;
+}
+
+.perfil p{
+  text-align: center;
+  font: normal arial;
+  font-size: 30px;
+}
+
+.foto{
+    width: 300px;
+    height: 300px;
+    margin-top: 30px;
+}
+
+.foto img{
+    width:100%;
+    height:100%;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vh;
+    width: 100vw;
+    
+}
+
+.endereço{
+    height: 50vh;
+    background: rgb(255, 255, 125);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-left: 10px;
+    padding-top: 60px;
+    
+    
+    padding-top: 20px;
+    font-size: 20px;
+    font: normal arial;
+    margin-top: 10px;
+}
+.endereço h2{
+    padding: 10px;
+}
+
+.endereço a{
+   
+     padding-top: 20px;
+    
+}
+
+.perfil a{
+            width:150px;
+            height: 50px;
+            border: 5px solid rgba(236, 236, 109, 0.76);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: purple;
+            font-size: 20px;
+}
+
+.perfil a:hover{
+    background: white;
+}
+main a{
+            width:150px;
+            height: 50px;
+            border: 5px solid rgba(236, 236, 109, 0.76);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: purple;
+            font-size: 20px;
+}
+
+main a:hover{
+    background: rgb(230, 173, 173);
+}
+
+.mapa{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+
